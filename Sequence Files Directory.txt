@@ -1,0 +1,32 @@
+revu/
+│  index.php                 → Login page
+│  register.php              → Register page
+│  logout.php                → Ends session
+│  db.php                    → Database connection
+│
+├── pages/
+│   ├── professor_dashboard.php
+│   ├── learner_dashboard.php
+│   ├── create_set.php
+│   ├── save_set.php
+│   ├── view_sets.php
+│   ├── view_questions.php
+│   ├── take_quiz.php
+│   └── results.php
+│
+├── assets/
+│   ├── css/
+│   │    └── style.css
+│   │
+│   ├── js/
+│   │    └── script.js
+│   │
+│   └── images/
+│        ├── logo.png
+│        └── icons/ (optional)
+│
+├── uploads/
+│   └── ocr/ (for AI image-to-question later)
+│
+└── sql/
+    └── revu_tables.sql (backup file of your database)

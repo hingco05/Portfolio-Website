@@ -1,0 +1,258 @@
+
+/** Design in Body of main & Picture standing Man */
+main {
+
+    width: 100%;
+    height: calc(100vh - 60px);
+    background-color: rgb(28, 31, 43);
+    margin-top: 60px;
+    background-image: url(../img/man_standing.png), url(../img/black_pattern.PNG);
+    background-size: 60vh, cover;
+    background-repeat: no-repeat;
+    background-position: bottom, left calc(50% + 10px),center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 100;
+    column-gap: 250px;
+}
+
+/** Design in header 1 (main section) */
+main .main-intro h1 {
+
+    font-size: 36px;
+    line-height: 55px;
+}
+
+
+/** Design in Container of 'My Work' */
+main a {
+    margin-top: 30px;
+    border-radius: 10px;
+    font-size: 18px;
+    display: block;
+    background-color: var(--site-color-01);
+    padding: 10px 20px;
+    width: fit-content;
+
+}
+
+/** Design in Container of 'My Work' to a Hovering the container */
+main a:hover{
+    background-color: var(--site-color-01-hover);
+
+}
+
+/** Line Design */
+main .main-quotes p {
+    border-left: 4px solid rgb(14, 238, 133);
+    padding-left: 20px;
+    margin: 40px 0;
+}
+
+/** making a margin in left side of a paragraph */
+/** You can see the margin of this is 80px left side */
+/** margin of a container */
+main .main-quotes p:nth-child(2) {
+    margin-left: 80px;
+}
+
+/** Design in Intro Paragraph */
+main .main-intro {
+    padding-bottom: 8vh;
+    position: relative;
+    left: 50px;
+}
+
+/** Design in Quotes Paragraph */
+main .main-quotes {
+    padding-bottom: 8vh;
+    position: relative;
+    left: 5%;
+}
+
+/** CATEGORY SECTION */
+
+/** making the container in category section to line up properly */
+.index-category {
+    width: 100%;
+    padding: 60px 0;
+    background-color: #fff;
+    display: flex;
+    justify-content: center;
+/** Column-gap to make ma gap in between images*/
+    column-gap: 20px;
+/** Wrap like text wrap that to can fit in the screen */
+/** but we already flex basis the paragraph into a 100% to make it sure in the top*/
+    flex-wrap: wrap;
+}
+
+/** Design in text color */
+.index-category p{
+   color: #111;
+   text-align: center;
+   padding-bottom: 40px;
+/** to allow the Flex wrap in .index-category or in our main container*/
+/** use this first Flex basis into a 100% to make it wrap in top*/
+   flex-basis: 100%;
+   text-transform: capitalize;
+   font-size: 50px;
+}
+
+/** Box Container in 4 Category */
+.index-category-box {
+    width: 200px;
+    height: 200px;
+    background-color: #111;
+    background-repeat: no-repeat;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /** To recognize the container at the bottom of the "dark-overlay"*/
+    position: relative;
+}
+
+/** Note!!! the word "Categories" is being recognized as a nth-child*/
+/** so we start in nth-child (2) in "web_development" to make sure it is in line */
+
+.index-category-box:nth-child(2) {
+    background-image: url(../img/category/web_development.jpg);
+}
+
+.index-category-box:nth-child(3) {
+    background-image: url(../img/category/movie_production.jpg);
+}
+
+.index-category-box:nth-child(4) {
+    background-image: url(../img/category/film_editing.jpg);
+}
+
+.index-category-box:nth-child(5) {
+    background-image: url(../img/category/photoshop.jpg);
+}
+
+
+/** Design the picture in category section */
+.dark-overlay {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: #000;
+    opacity: 0.5;
+    transition: all ease-in-out 200ms;
+}
+
+/** Hovering the Picture in Category Section */
+.index-category-box:hover .dark-overlay {
+    opacity: 0;
+}
+
+/** Text Design inside the box of Category Section */
+.index-category-box h3 {
+    font-size: 18px;
+    line-height: 28px;
+    text-align: center;
+    text-shadow: -2px 2px 4px #000000;
+/** z-index to make the text in the front*/
+    z-index: 1;
+}
+
+
+/** About Section*/
+/** Index Body */
+/** Designing the body of About Section */
+.index-about{
+    width: 100%;
+    padding: 60px 100px;
+    background-color: #1A253A;
+    justify-content: center;
+    display: flex;
+    align-items: center;
+    column-gap: 60px;
+}
+
+
+/** Profile Picture (PF) in about section */
+.index-about-image img{
+    width: 300px;
+    border-radius: 300px;
+}
+
+/** Make the container of a text to be able to fit in a fix container */
+.index-about-text{
+    flex-basis: auto;}
+
+/** margin in top and bottom of a about me */
+.index-about-text p{
+    padding: 20px 0;
+}
+
+/** The design in container of "Get to know me" */
+.index-about-text a{
+    font-size: 18px;
+    border-radius: 10px;
+    height: 36px;
+    display: block;
+    line-height: 36px;
+    background-color: var(--site-color-01);
+    padding: 0px 20px;
+    width: fit-content;
+}
+
+/** Hovering the design in container of "Get to know me" */
+.index-about-text a:hover{
+    background-color: var(--site-color-01-hover);
+}
+
+/** The container of all skills 3rd subset section */
+.index-about-skill {
+    flex-basis: 350px;
+    padding-top: 20px;
+}
+
+/** Spacing in upper letter */
+.index-about-skill p{
+    padding-top: 5px;
+}
+
+/** container of skill bar */
+.index-about-skill-bar {
+    width: calc(100%-8px);
+    height: 10px;
+    border: 2px solid #0B0F16;
+}
+
+/** Designing the fill up bar */
+.index-about-skill-bar-fill {
+    height: 100%;
+    background-color: var(--site-color-01);
+}
+
+
+/** Loading Bar */
+.htmlcss{
+    width: 95%;
+}
+
+.js{
+    width: 80%;
+}
+
+.pr{
+    width: 75%;
+    
+}
+.ae{
+    width: 60%;
+}
+
+.ps{
+    width: 95%;
+}
+
+.ai{
+    width: 85%;
+}

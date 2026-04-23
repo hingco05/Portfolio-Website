@@ -1,0 +1,187 @@
+/* in order to change all the nested coded is that need a root code in a css in order to change in one click or in one go like this if I change the color then if I put the code in a specific container like the header and body then it will change of them */
+
+:root{
+
+    --header-color: rgb(175, 247, 187);
+    --site-color-01: #83d898;
+    --site-color-01-hover: #09f172;
+    --text-color: white;
+    --link-text: rgb(0, 0, 0);
+    --navigation-hover: #1451fa;
+
+
+}
+
+
+/* The position of the choices in Navigation Bar */
+
+.header-main-nav ul li {
+  display: inline;
+  float: left;
+}
+
+body{
+    
+    background-color: rgb(61, 61, 61);
+}
+
+/* he hovering icon color */
+body::after{
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+    z-index: -1;
+    content: url(../img/fb.png) url(../img/ig.png);
+}
+
+
+h1 {
+
+    font-size: 26px;
+    line-height: 32px;
+    color: var(--text-color);
+    font-family: Amarna;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+h2 {
+
+    font-size: 28px;
+    line-height: 32px;
+    color: var(--text-color);
+    font-family: Amarna;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+h3 {
+
+    font-size: 26px;
+    line-height: 32px;
+   color: var(--text-color);
+    font-family: Amarna;
+    font-weight: 600;
+    text-transform: uppercase;
+
+}
+
+p {
+
+    font-size: 16px;
+    line-height: 30px;
+    color: var(--text-color);
+    font-family: Amarna;
+    
+}
+
+
+
+
+a{
+
+    font-size: 14px;
+    line-height: 18px;
+    color: var(--link-text);
+    font-family: Amarna;
+    cursor: pointer;
+}
+
+
+/* "calc()" this command is to define and calculate the with, height, or any length that you desire if you want a specific length*/
+/* creating a variable with the command of var() and define the value with the 2 dash -- and then define & name it ^_^*/
+
+/* The design in Navigation bar*/
+.header-main{
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    height: 60px;
+    background-color: var(--header-color);
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+}
+
+.header-main-logo{
+    width: fit-content;
+    height: 100%;
+    padding-left: 60px;
+    display: flex;
+}
+
+.header-main-logo img{
+    height: 40px;
+    align-self: center;
+}
+
+.header-main-nav{
+    width: fit-content;
+    height: 100%;
+}
+
+
+.header-main-nav ul{
+   list-style: none;
+   margin-left: 30px;
+}
+
+
+/* Position in List in Navigation */
+.header-main-nav ul li{
+   display: inline;
+   float: left;
+   
+}
+
+/* design in a specific letter in Navigation */
+.header-main-nav ul li a{
+   padding: 0 10px;
+   font-family: "Geom", sans-serif;
+   line-height: 60px;
+   display: block;
+   height: 100%;
+}
+
+/* Hover the navigation color */
+.header-main-nav ul li a:hover{
+   color: var(--navigation-hover);
+}
+
+/* facebook and IG */
+.header-main-sm{
+    width: fit-content;
+    height: 100%;
+    padding-right: 60px;
+    display: flex;
+    align-items: center;
+    column-gap: 10px;
+}
+
+.header-main-sm-fb{
+width: 20px;
+height: 20px;
+background-image: url(../img/fb-B&W.png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.header-main-sm-fb:hover{
+background-image: url(../img/fb.png);
+}
+
+
+.header-main-sm-ig {
+width: 20px;
+height: 20px;
+background-image: url(../img/ig\ B&W.png);
+background-repeat: no-repeat;
+background-size: cover;
+}
+
+.header-main-sm-ig:hover{
+background-image: url(../img/ig.png);
+}

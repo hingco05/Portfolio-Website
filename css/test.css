@@ -1,0 +1,33 @@
+body{
+
+    background-color: rgb(43, 42, 42);
+
+}
+
+
+/* Absolute ""positioning"" will be like floating so the .container will fill up the rest and the .box will be like floating*/
+
+/* Fixed ""positioning""  will sticking but permanent like even you were scrolling and waiting the page it still there*/
+
+/* Sticky ""positioning  will*/
+
+.box{
+    position: sticky;
+    right: 0px;
+    top: 0px;
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+
+}
+
+
+/* Posiion: relative >> the inside of container will be relative based on a HTML like you put the box inside of box <div>  <div></div>    </div>*/
+.container{
+
+    
+    width: 100px;
+    height: 200vh;
+    background-color: rgb(255, 153, 0);
+
+}
