@@ -6,7 +6,7 @@ main {
     height: calc(100vh - 60px);
     background-color: rgb(28, 31, 43);
     margin-top: 60px;
-    background-image: url(../img/man_standing.png), url(../img/black_pattern.PNG);
+    background-image: url(../img/man_standing.png), url(../img/dark_dessert.PNG);
     background-size: 60vh, cover;
     background-repeat: no-repeat;
     background-position: bottom, left calc(50% + 10px),center;
@@ -168,22 +168,24 @@ main .main-quotes {
     width: 100%;
     padding: 60px 100px;
     background-color: #1A253A;
-    justify-content: center;
+}
+
+.index-about-flex{
     display: flex;
+    justify-content: center;
     align-items: center;
     column-gap: 60px;
 }
 
-
 /** Profile Picture (PF) in about section */
 .index-about-image img{
-    width: 300px;
+    width: 150px;
     border-radius: 300px;
 }
 
 /** Make the container of a text to be able to fit in a fix container */
 .index-about-text{
-    flex-basis: auto;}
+    flex-basis: 500px;}
 
 /** margin in top and bottom of a about me */
 .index-about-text p{
@@ -209,7 +211,7 @@ main .main-quotes {
 
 /** The container of all skills 3rd subset section */
 .index-about-skill {
-    flex-basis: 350px;
+    flex-basis: 200px;
     padding-top: 20px;
 }
 

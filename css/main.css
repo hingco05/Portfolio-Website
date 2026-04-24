@@ -35,6 +35,12 @@ body::after{
     content: url(../img/fb.png) url(../img/ig.png);
 }
 
+.wrapper-main {
+    width: 1000px;
+    margin: auto;
+}
+
+
 
 h1 {
 
@@ -50,7 +56,7 @@ h1 {
 h2 {
 
     font-size: 28px;
-    line-height: 32px;
+    line-height: 30px;
     color: var(--text-color);
     font-family: Amarna;
     font-weight: 600;
@@ -74,7 +80,7 @@ p {
     font-size: 16px;
     line-height: 30px;
     color: var(--text-color);
-    font-family: Amarna;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
     
 }
 

@@ -1,0 +1,30 @@
+
+======Image Container=======
+
+.index-about-image
+{
+    border: 4px solid pink;
+}
+
+.index-about-image img
+{
+    width: 300px;
+    border-radius: 300px;
+}
+
+======Text Container=======
+
+.index-about-text
+{
+    flex-basis: 455px;
+    border: 4px solid pink;
+}
+
+======Skills Container=======
+
+.index-about-skill 
+{
+    border: 4px solid pink;
+    flex-basis: 350px;
+    padding-top: 20px;
+}
